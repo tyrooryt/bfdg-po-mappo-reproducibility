@@ -37,4 +37,4 @@ The current source-data snapshot reports the 20 completed original-gate physical
 
 ## Supplementary table files
 
-See `supplementary_tables/INDEX.csv` and `supplementary_tables/INDEX.json` after extracting the companion archive. Original table objects and cells are also retained in a structured JSON export. File hashes accompany the release.
+See `supplementary_tables/INDEX.csv` and `supplementary_tables/FILE_MANIFEST.json` after extracting the companion archive. Original table objects and cells are also retained in a structured JSON export. File hashes accompany the release.
