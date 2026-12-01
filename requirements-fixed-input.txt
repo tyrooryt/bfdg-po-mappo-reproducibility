@@ -1,0 +1,3 @@
+# Existing tested CPU environment. A new installation was not tested.
+numpy==1.26.4
+torch==2.6.0
