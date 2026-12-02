@@ -6,7 +6,12 @@ This repository links diagnostic evidence and measurement-update choices to dece
 
 ## Downloads
 
-Use the fixed [research release](https://github.com/tyrooryt/bfdg-po-mappo-reproducibility/releases/tag/repro-2026-12-01).
+| Fixed release | Contents |
+| --- | --- |
+| [Simulation reproducibility](https://github.com/tyrooryt/bfdg-po-mappo-reproducibility/releases/tag/repro-2026-12-01) | Frozen models, saved simulation inputs and scoring scripts for reproducing the reported comparisons. |
+| [Robotarium hardware data](https://github.com/tyrooryt/bfdg-po-mappo-reproducibility/releases/tag/hardware-tables-2026-12-03) | Figure 4 position-error traces, Table S37, run-level results for the additional hardware experiments and a numbered table index. |
+
+### Using the simulation archives
 
 1. Download `bfdg-po-records-models.zip` and `bfdg-po-reporting-code.zip`.
 2. Verify their hashes against `SHA256SUMS.txt`.
@@ -30,7 +35,7 @@ The fixed-input checks use recorded measurements, actions and lidar slots. New s
 
 ## Engineering results and source data
 
-The current reporting snapshot corresponds to manuscript revision v11. The independent-training, 32,000-run interface and 6,000-run evidence comparisons have different protocols.
+The December 1 reporting snapshot corresponds to manuscript revision v11. The independent-training, 32,000-run interface and 6,000-run evidence comparisons have different protocols.
 
 `source_data/` contains 20 original-gate Robotarium run summaries, the recovery curves and the main engineering tables. The physical controller used shared healthy tracking for routing, safety and terminal hold. Early-offset arrival followed withdrawal. Each method–condition comparison has two physical runs from previously exposed input seeds and one frozen actor.
 
