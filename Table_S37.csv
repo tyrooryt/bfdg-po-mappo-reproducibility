@@ -1,0 +1,10 @@
+Condition,Method,Arrival 0/1 (s),Position RMSE 0/1 (cm),Velocity RMSE 0/1 (m/s)
+Persistent position,NN23,NR / NR,25.48 / 25.49,—
+Persistent position,NIS_05,NR / NR,69.93 / 75.51,—
+Persistent position,Pure model,NR / NR,108.62 / 108.27,—
+Persistent position,TRR,NR / NR,74.59 / 77.01,—
+Smooth,Pure model,NR / NR,118.20 / 120.81,—
+Smooth,TRR,30.52 / 31.41,24.08 / 24.12,—
+Joint,NN23,20.63 / 29.57,9.64 / 9.48,0.029 / 0.017
+Joint,Standard KF,NR / Missing,32.22 / Missing,0.316 / Missing
+Joint,TRR,NR / NR,101.67 / 108.20,0.014 / 0.019

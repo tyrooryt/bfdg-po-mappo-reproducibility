@@ -4,14 +4,17 @@ Research materials for **Fault-Diagnosis-Gated Predict-Only State Estimation for
 
 This repository links diagnostic evidence and measurement-update choices to decentralized navigation outcomes. It contains reporting data, selected frozen source code and download instructions for the saved-record/model archive.
 
+## Paper tables and hardware data
+
+Browse the [numbered supplementary tables](Supplementary-tables.md). Each table points back to its section in the supplement. [Table S36](Supplementary-tables.md#table-s36) covers the initial 20 scored hardware runs and [Table S37](Supplementary-tables.md#table-s37) adds 17. The earlier response-matched paired study is reported separately.
+
+* [Figure 4 source data](Figure4_hardware_traces.csv) give four-robot position RMSE in cm by batch, estimator, offset duration and control index. Relative index zero is observation 39, the first observation after all finite offsets ended. Persistent NN23 retained the offset at the corresponding indices.
+* [Additional run summaries](Hardware_additional_runs.csv) give arrival, fault-period position RMSE in metres, velocity RMSE in m/s when recorded, measurement counts and team travel distances. Hold-excluded position RMSE uses the affected observations outside terminal hold. The additional series contains 17 scored runs, two earlier pre-task aborts and one unscored repeat awaiting verification in this snapshot. Empty endpoints are missing; a completed run without team arrival is labelled separately.
+* [Table S37 as CSV](Table_S37.csv) uses batch 0 / batch 1 order. Both hardware batches use one frozen actor. All archived table IDs and cell values for the original series remain available from the December 1 release.
+
 ## Downloads
 
-| Fixed release | Contents |
-| --- | --- |
-| [Simulation reproducibility](https://github.com/tyrooryt/bfdg-po-mappo-reproducibility/releases/tag/repro-2026-12-01) | Frozen models, saved simulation inputs and scoring scripts for reproducing the reported comparisons. |
-| [Robotarium hardware data](https://github.com/tyrooryt/bfdg-po-mappo-reproducibility/releases/tag/hardware-tables-2026-12-03) | Figure 4 position-error traces, Table S37, run-level results for the additional hardware experiments and a numbered table index. |
-
-### Using the simulation archives
+Use the fixed [research release](https://github.com/tyrooryt/bfdg-po-mappo-reproducibility/releases/tag/repro-2026-12-01).
 
 1. Download `bfdg-po-records-models.zip` and `bfdg-po-reporting-code.zip`.
 2. Verify their hashes against `SHA256SUMS.txt`.
@@ -35,9 +38,9 @@ The fixed-input checks use recorded measurements, actions and lidar slots. New s
 
 ## Engineering results and source data
 
-The December 1 reporting snapshot corresponds to manuscript revision v11. The independent-training, 32,000-run interface and 6,000-run evidence comparisons have different protocols.
+The original December 1 reporting snapshot corresponds to manuscript revision v11. The independent-training, 32,000-run interface and 6,000-run evidence comparisons have different protocols.
 
-`source_data/` contains 20 original-gate Robotarium run summaries, the recovery curves and the main engineering tables. The physical controller used shared healthy tracking for routing, safety and terminal hold. Early-offset arrival followed withdrawal. Each method–condition comparison has two physical runs from previously exposed input seeds and one frozen actor.
+In the December 1 release, `source_data/` contains 20 original-gate Robotarium run summaries, the recovery curves and the main engineering tables. The physical controller used shared healthy tracking for routing, safety and terminal hold. Early-offset arrival followed withdrawal. Each method–condition comparison has two physical runs from previously exposed input seeds and one frozen actor.
 
 `supplementary_tables/` provides the complete tabular record and an index connecting table identifiers, captions and source objects. The manuscript and its supplementary PDF supply the methods, scientific interpretation and operating conditions.
 
