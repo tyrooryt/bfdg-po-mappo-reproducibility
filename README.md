@@ -6,10 +6,22 @@ This repository links diagnostic evidence and measurement-update choices to dece
 
 ## Paper tables and hardware data
 
+The current manuscript reports **38 scored four-robot runs**. The December 3 snapshot covers 37. The independent batch-1 standard KF repeat completed the series: the team did not reach all goals, and fault-period position RMSE was 32.67 cm. The earlier prescreen abort remains unscored.
+
+| Current manuscript | Fixed data release |
+| --- | --- |
+| Simulation records, models and reproduction scripts | [December 1 simulation release](https://github.com/tyrooryt/bfdg-po-mappo-reproducibility/releases/tag/repro-2026-12-01) |
+| Table 4: five-arm results on 2,400 runs | [All 20 cells and acceptance criteria](https://github.com/tyrooryt/bfdg-po-mappo-reproducibility/releases/tag/table4-five-arm-2400-2026-12-03) |
+| Table 5: three-way operating-point comparison; §7.2: phase-resolved AUC | [Paired results, traces and analysis scripts](https://github.com/tyrooryt/bfdg-po-mappo-reproducibility/releases/tag/gate-evidence-2026-12-06) |
+| Table 6: hardware results and recovery curves | [37-run historical snapshot](https://github.com/tyrooryt/bfdg-po-mappo-reproducibility/releases/tag/hardware-tables-2026-12-03) |
+| Table 6C: recurrent joint position and velocity bias (archived as Table 5C) | [Six scored runs, standard KF repeat and original prescreen abort](https://github.com/tyrooryt/bfdg-po-mappo-reproducibility/releases/tag/table5c-joint-bias-2026-12-04) |
+
+Table 5 in the current manuscript refers to the operating-point experiment. The filename Table_5C_scored_runs.csv in the hardware release retains the earlier numbering for current Table 6C.
+
 Browse the [numbered supplementary tables](Supplementary-tables.md). Each table points back to its section in the supplement. [Table S36](Supplementary-tables.md#table-s36) covers the initial 20 scored hardware runs and [Table S37](Supplementary-tables.md#table-s37) adds 17. The earlier response-matched paired study is reported separately.
 
 * [Figure 4 source data](Figure4_hardware_traces.csv) give four-robot position RMSE in cm by batch, estimator, offset duration and control index. Relative index zero is observation 39, the first observation after all finite offsets ended. Persistent NN23 retained the offset at the corresponding indices.
-* [Additional run summaries](Hardware_additional_runs.csv) give arrival, fault-period position RMSE in metres, velocity RMSE in m/s when recorded, measurement counts and team travel distances. Hold-excluded position RMSE uses the affected observations outside terminal hold. The additional series contains 17 scored runs, two earlier pre-task aborts and one unscored repeat awaiting verification in this snapshot. Empty endpoints are missing; a completed run without team arrival is labelled separately.
+* [Additional run summaries](Hardware_additional_runs.csv) give arrival, fault-period position RMSE in metres, velocity RMSE in m/s when recorded, measurement counts and team travel distances. Hold-excluded position RMSE uses the affected observations outside terminal hold. This historical file records 17 additional scored runs, two earlier pre-task aborts and the repeat as pending at the snapshot date. The Table 6C release above supplies the verified repeat. Empty endpoints are missing; a completed run without team arrival is labelled separately.
 * [Table S37 as CSV](Table_S37.csv) uses batch 0 / batch 1 order. Both hardware batches use one frozen actor. All archived table IDs and cell values for the original series remain available from the December 1 release.
 
 ## Downloads
@@ -42,7 +54,7 @@ The original December 1 reporting snapshot corresponds to manuscript revision v1
 
 In the December 1 release, `source_data/` contains 20 original-gate Robotarium run summaries, the recovery curves and the main engineering tables. The physical controller used shared healthy tracking for routing, safety and terminal hold. Early-offset arrival followed withdrawal. Each method–condition comparison has two physical runs from previously exposed input seeds and one frozen actor.
 
-`supplementary_tables/` provides the complete tabular record and an index connecting table identifiers, captions and source objects. The manuscript and its supplementary PDF supply the methods, scientific interpretation and operating conditions.
+`supplementary_tables/` provides the complete tabular record and an index connecting table identifiers, captions and source objects. The current manuscript gives the methods, interpretation and operating conditions; the numbered tables remain available in the archives.
 
 ## Third-party materials and reuse
 
